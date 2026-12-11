@@ -61,19 +61,15 @@ shapes = {
     ],
 }
 df_shapes = pd.DataFrame(shapes)
-df_shapes
 
 # %% Q2. Column names
 columns = df_final.columns
-columns
 
 # %% Q3. Top 5 lines
 head = df_final.head(5)
-head
 
 # %% Q4. Last 5 lines
 tail = df_final.tail(5)
-tail
 
 # %% Q5.  statistical description of all the datasets
 describe_final = df_final.describe(include="all")
@@ -81,28 +77,21 @@ describe_part1 = part1.describe(include="all")
 describe_part2 = part2.describe(include="all")
 describe_mapping = patient_mapping.describe(include="all")
 
-describe_part1, describe_part2, describe_mapping, describe_final
-
 # %% Q1. Number of visits
 nb_visits = len(df_final)
-nb_visits
 
 # %% Q2. Number of visits per gender
 visits_per_gender = df_final.groupby("patient_gender_description").size()
-visits_per_gender
 
 
 # %% Q3. Top 3 departments with the most visits
 top_departments = df_final.groupby("department_referral").size().nlargest(3)
-top_departments
 
 # %% Q4. Patient average satisfaction score
 sat_score = df_final["patient_sat_score_on_20"].mean()
-sat_score
 
 # %% Q5.Patient average waiting time (in minutes)
 waiting_time = df_final["patient_waittime"].mean()
-waiting_time
 
 # %% Q1. Number of visits per gender
 fig, ax = plt.subplots()
@@ -139,7 +128,6 @@ dict_analysis = {
     "5. What is the average patient waiting time (in minutes)": waiting_time,
 }
 df_analysis = pd.DataFrame(list(dict_analysis.items()), columns=["Question", "Answer"])
-df_analysis
 
 
 # %% Export the tables and the graphs into one Excel file, one sheet each
