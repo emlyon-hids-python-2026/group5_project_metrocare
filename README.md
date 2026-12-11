@@ -6,6 +6,19 @@ exports charts and tables.
 
 ## Run locally
 
+### Jupyter notebook
+
+Run `uv sync`, open the `group5_project_metrocare` folder itself in VS Code
+(rather than the parent folder containing multiple projects), and select this
+project's `.venv` for both the Python interpreter and notebook kernel. Then
+open `notebooks/Metrocare_data_view.ipynb` and choose **Run All**. The notebook
+can locate its data when the working directory is the project, `notebooks/`, or
+the parent workspace folder.
+
+```powershell
+uv sync
+```
+
 Start the Streamlit upload interface:
 
 ```powershell
